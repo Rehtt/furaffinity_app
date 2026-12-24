@@ -15,6 +15,7 @@ An unofficial [Flutter](https://flutter.dev/) client for [FurAffinity](https://w
 | Version | Download |
 |---------|----------|
 | **Latest** | [Releases](https://github.com/Rehtt/furaffinity_app/releases/latest) |
+| **v1.3.2** | [furaffinity_app-1.3.2.apk](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.2/furaffinity_app-1.3.2.apk) · [SHA256](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.2/furaffinity_app-1.3.2.apk.sha256) · [Release notes](https://github.com/Rehtt/furaffinity_app/releases/tag/v1.3.2) |
 | **v1.3.1** | [furaffinity_app-1.3.1.apk](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.1/furaffinity_app-1.3.1.apk) · [SHA256](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.1/furaffinity_app-1.3.1.apk.sha256) · [Release notes](https://github.com/Rehtt/furaffinity_app/releases/tag/v1.3.1) |
 | **v1.3.0** | [furaffinity_app-1.3.0.apk](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.0/furaffinity_app-1.3.0.apk) · [SHA256](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.0/furaffinity_app-1.3.0.apk.sha256) · [Release notes](https://github.com/Rehtt/furaffinity_app/releases/tag/v1.3.0) |
 | **v1.2.3** | [furaffinity_app-1.2.3.apk](https://github.com/Rehtt/furaffinity_app/releases/download/v1.2.3/furaffinity_app-1.2.3.apk) · [SHA256](https://github.com/Rehtt/furaffinity_app/releases/download/v1.2.3/furaffinity_app-1.2.3.apk.sha256) · [Release notes](https://github.com/Rehtt/furaffinity_app/releases/tag/v1.2.3) |
@@ -36,6 +37,18 @@ An unofficial [Flutter](https://flutter.dev/) client for [FurAffinity](https://w
 Pre-built APKs are published on the [Releases](https://github.com/Rehtt/furaffinity_app/releases) page.
 
 ## Changelog
+
+### v1.3.2 — 2026-12-24
+
+This release fixes incorrect avatars and improves browsing reliability.
+
+- Submission pages now show the artist’s avatar when you’re signed in. User profiles no longer fall back to your own avatar (#2).
+- Refreshing Home, Notifications or profile lists no longer mixes in older results. Failed pages stop retrying on every scroll.
+- Favorites apply to the submission you selected. Swiping to another submission clears the previous comment draft and tag selection.
+- Network requests now time out and report HTTP errors. Titles and comments containing “just a moment” no longer trigger Cloudflare verification.
+- Downloads keep their file extensions even when long names are shortened. Backup imports tolerate fields of the wrong type and reject malformed proxy hosts.
+- Thumbnails and avatars decode at display size. Image translation now prepares requests off the UI thread.
+- The app can start even if one local data store fails to load.
 
 ### v1.3.1 — 2026-08-29
 

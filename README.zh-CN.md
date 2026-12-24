@@ -15,6 +15,7 @@
 | 版本 | 下载 |
 |------|------|
 | **最新版** | [Releases](https://github.com/Rehtt/furaffinity_app/releases/latest) |
+| **v1.3.2** | [furaffinity_app-1.3.2.apk](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.2/furaffinity_app-1.3.2.apk) · [SHA256](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.2/furaffinity_app-1.3.2.apk.sha256) · [发布说明](https://github.com/Rehtt/furaffinity_app/releases/tag/v1.3.2) |
 | **v1.3.1** | [furaffinity_app-1.3.1.apk](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.1/furaffinity_app-1.3.1.apk) · [SHA256](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.1/furaffinity_app-1.3.1.apk.sha256) · [发布说明](https://github.com/Rehtt/furaffinity_app/releases/tag/v1.3.1) |
 | **v1.3.0** | [furaffinity_app-1.3.0.apk](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.0/furaffinity_app-1.3.0.apk) · [SHA256](https://github.com/Rehtt/furaffinity_app/releases/download/v1.3.0/furaffinity_app-1.3.0.apk.sha256) · [发布说明](https://github.com/Rehtt/furaffinity_app/releases/tag/v1.3.0) |
 | **v1.2.3** | [furaffinity_app-1.2.3.apk](https://github.com/Rehtt/furaffinity_app/releases/download/v1.2.3/furaffinity_app-1.2.3.apk) · [SHA256](https://github.com/Rehtt/furaffinity_app/releases/download/v1.2.3/furaffinity_app-1.2.3.apk.sha256) · [发布说明](https://github.com/Rehtt/furaffinity_app/releases/tag/v1.2.3) |
@@ -36,6 +37,18 @@
 安装包见 [Releases](https://github.com/Rehtt/furaffinity_app/releases) 页面。
 
 ## 版本日志
+
+### v1.3.2 — 2026-12-24
+
+本次更新修复了头像显示错误，并改善了浏览和启动时的稳定性。
+
+- 登录后，作品页会正确显示作者头像，用户主页也不再误用自己的头像（#2）。
+- 刷新首页、通知或用户主页的列表后，旧请求的结果不再混入新列表。分页加载失败后，滚动时不会反复重试。
+- 收藏操作会正确应用到所选作品。滑动切换作品时，上一件作品的评论草稿和标签选择会清空。
+- 网络请求增加超时限制，遇到 HTTP 错误时会提示状态码。标题或评论中的“just a moment”不再误触发 Cloudflare 验证。
+- 下载文件名过长时会保留扩展名。导入备份时，字段类型错误不再中断导入，格式异常的代理主机会被拒绝。
+- 缩略图和头像按显示尺寸解码，图片翻译请求的编码移至后台，减少界面卡顿。
+- 即使某项本地数据读取失败，应用也能正常启动。
 
 ### v1.3.1 — 2026-08-29
 
